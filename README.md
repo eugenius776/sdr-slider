@@ -14,7 +14,6 @@ Put `SdrSlider.cs` and `build.cmd` in one folder and double-click `build.cmd`. I
 
 ## Limits
 
-- Not yet tested on a real Windows PC.
 - Works only while HDR is on. Otherwise it shows "HDR is off".
 - Appears on the main taskbar only. With several HDR monitors, it changes them all together.
 - Windows has no public API for changing this setting, so the app uses an undocumented call that a Windows update could break.
